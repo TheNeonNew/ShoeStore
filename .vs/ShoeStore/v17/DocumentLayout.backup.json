@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\ShoeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\shoestore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:shoestore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productslistwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productslistwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productslistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productslistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productcard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productcard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\views\\productcard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:views\\productcard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\data\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:data\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\data\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:data\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\shoestoredbskarnovichcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\shoestoredbskarnovichcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\ordersproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\ordersproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\productsbyorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\productsbyorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|g:\\shoestore\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD8652-ACE9-46EE-91E0-38FA53C871FB}|ShoeStore.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "G:\\ShoeStore\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "G:\\ShoeStore\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T02:55:03.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCard.xaml.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductCard.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ProductCard.xaml.cs",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductCard.xaml.cs",
+              "RelativeToolTip": "Views\\ProductCard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:16:58.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginWindow.xaml.cs",
+              "ToolTip": "G:\\ShoeStore\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T03:13:31.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsListWindow.xaml.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductsListWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ProductsListWindow.xaml.cs",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductsListWindow.xaml.cs",
+              "RelativeToolTip": "Views\\ProductsListWindow.xaml.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAEwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:20:14.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductCard.xaml",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductCard.xaml",
+              "RelativeDocumentMoniker": "Views\\ProductCard.xaml",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductCard.xaml",
+              "RelativeToolTip": "Views\\ProductCard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T04:08:51.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginWindow.xaml",
+              "ToolTip": "G:\\ShoeStore\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T03:01:47.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductView.xaml.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ProductView.xaml.cs",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductView.xaml.cs",
+              "RelativeToolTip": "Views\\ProductView.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:10:53.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductView.xaml",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductView.xaml",
+              "RelativeDocumentMoniker": "Views\\ProductView.xaml",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductView.xaml",
+              "RelativeToolTip": "Views\\ProductView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T04:09:35.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShoeStore",
+              "DocumentMoniker": "G:\\ShoeStore\\ShoeStore.csproj",
+              "RelativeDocumentMoniker": "ShoeStore.csproj",
+              "ToolTip": "G:\\ShoeStore\\ShoeStore.csproj",
+              "RelativeToolTip": "ShoeStore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T04:41:12.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsListWindow.xaml",
+              "DocumentMoniker": "G:\\ShoeStore\\Views\\ProductsListWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\ProductsListWindow.xaml",
+              "ToolTip": "G:\\ShoeStore\\Views\\ProductsListWindow.xaml",
+              "RelativeToolTip": "Views\\ProductsListWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T02:56:04.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:31:23.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "G:\\ShoeStore\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:40:27.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "State.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Data\\State.cs",
+              "RelativeDocumentMoniker": "Data\\State.cs",
+              "ToolTip": "G:\\ShoeStore\\Data\\State.cs",
+              "RelativeToolTip": "Data\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:14:55.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Data\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "Data\\CurrentUser.cs",
+              "ToolTip": "G:\\ShoeStore\\Data\\CurrentUser.cs",
+              "RelativeToolTip": "Data\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:14:49.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductCategory.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\ProductCategory.cs",
+              "RelativeDocumentMoniker": "Models\\ProductCategory.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\ProductCategory.cs",
+              "RelativeToolTip": "Models\\ProductCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:55:11.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShoeStoreDbskarnovichContext.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\ShoeStoreDbskarnovichContext.cs",
+              "RelativeDocumentMoniker": "Models\\ShoeStoreDbskarnovichContext.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\ShoeStoreDbskarnovichContext.cs",
+              "RelativeToolTip": "Models\\ShoeStoreDbskarnovichContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:49:40.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductsByOrder.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\ProductsByOrder.cs",
+              "RelativeDocumentMoniker": "Models\\ProductsByOrder.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\ProductsByOrder.cs",
+              "RelativeToolTip": "Models\\ProductsByOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:55:15.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Role.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:55:20.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Models\\Supplier.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\Supplier.cs",
+              "RelativeToolTip": "Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:55:38.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:55:42.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrdersProduct.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\OrdersProduct.cs",
+              "RelativeDocumentMoniker": "Models\\OrdersProduct.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\OrdersProduct.cs",
+              "RelativeToolTip": "Models\\OrdersProduct.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:54:45.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "G:\\ShoeStore\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "Models\\Manufacturer.cs",
+              "ToolTip": "G:\\ShoeStore\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:54:29.612Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
